@@ -35,13 +35,13 @@ Before running the project, make sure you have installed:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/HabitTracker.git
+git clone https://github.com/yashikachandrakar04/habittracker.git
 ```
 
 Navigate to the project:
 
 ```bash
-cd HabitTracker
+cd habittracker
 ```
 
 Install dependencies:
@@ -91,7 +91,7 @@ npm run ios
 ## 📁 Project Structure
 
 ```text
-HabitTracker/
+habittracker/
 ├── android/
 ├── ios/
 ├── src/
